@@ -39,6 +39,6 @@ jobs:
         with:
           tag_name: v1.${{ github.run_number }}
           name: Brigade Sarthe v1.${{ github.run_number }}
-          body: APK compilé automatiquement depuis le commit ${{ github.sha }}.
+          body: ${{ github.event.head_commit.message || 'Compilation manuelle.' }}
           files: brigade-sarthe.apk
           make_latest: true
