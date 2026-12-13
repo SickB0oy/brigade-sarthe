@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône : pion OTAN d'infanterie bleu sur fond sombre -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#10161C" android:pathData="M24,0a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path android:fillColor="#2C6A8F" android:pathData="M8,17h32v18h-32z" />
+    <path android:fillColor="#9FDCF5" android:pathData="M8,15h32v18h-32z" />
+    <path android:strokeColor="#0B1A22" android:strokeWidth="2" android:fillColor="#00000000"
+        android:strokeLineJoin="round" android:pathData="M8,15h32v18h-32z" />
+    <path android:strokeColor="#0B1A22" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M8,15L40,33M40,15L8,33" />
+    <path android:strokeColor="#FFD54A" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M21,8v4M27,8v4" />
+</vector>
